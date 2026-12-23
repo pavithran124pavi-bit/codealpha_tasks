@@ -3,7 +3,7 @@ CodeAlpha AI Internship, Task 1.
 
 ## Features
 - Enter text and choose source (or auto detect) and target languages
-- Translation by Google Translate through the `deep-translator` library (no API key)
+- Translation by Google Translate through the `deep-translator` library (no API key), with MyMemory as a backup
 - Copy button and text-to-speech (gTTS)
 
 ## Run
