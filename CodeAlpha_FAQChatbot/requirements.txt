@@ -1,3 +1,4 @@
 streamlit>=1.39
 nltk
 scikit-learn
+scikit-learn.
